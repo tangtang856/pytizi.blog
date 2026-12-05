@@ -149,7 +149,7 @@ code {
 }
 
 .header-actions { display: flex; align-items: center; gap: 8px; }
-.btn-search, .btn-menu {
+.btn-search, .btn-menu, .btn-contact {
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -162,9 +162,39 @@ code {
   border: 1px solid var(--border-strong);
   border-radius: 8px;
   cursor: pointer;
+  white-space: nowrap;
+}
+.btn-contact {
+  background: var(--primary-soft);
+  color: var(--primary);
+  border-color: var(--primary-border);
+}
+.btn-contact:hover {
+  background: var(--primary);
+  color: #fff;
+  border-color: var(--primary);
 }
 .btn-search:hover, .btn-menu:hover { background: var(--primary-soft); border-color: var(--primary-border); color: var(--primary); }
 .btn-menu { display: none; }
+
+/* Contact Modal & Cards */
+.contact-modal-body { padding: 22px 24px; }
+.contact-modal-desc { margin: 0 0 16px; font-size: 0.92rem; color: var(--ink-2); }
+.contact-channels { display: grid; gap: 12px; }
+.contact-channel-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 16px;
+  background: var(--surface-soft);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+.contact-channel-info strong { display: block; color: var(--ink); font-size: 0.95rem; }
+.contact-channel-info span { font-family: var(--font-mono); font-size: 0.84rem; color: var(--ink-muted); }
+.contact-channel-btns { display: flex; gap: 8px; flex-wrap: wrap; }
 
 @media (max-width: 960px) {
   .nav-links {

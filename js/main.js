@@ -921,4 +921,79 @@
       }
     });
   }
+
+  // 5. 联络我们弹窗（Gmail & Telegram）
+  var contactBtn = document.getElementById("contact-open");
+  if (contactBtn) {
+    var modal = document.createElement("div");
+    modal.className = "search-modal";
+    modal.id = "contact-modal";
+    modal.setAttribute("role", "dialog");
+    modal.setAttribute("aria-modal", "true");
+    modal.setAttribute("aria-label", "联络我们");
+    modal.innerHTML =
+      '<div class="search-box">' +
+        '<div class="search-input-wrap" style="justify-content:space-between;">' +
+          '<strong style="font-size:1.05rem;color:#0f172a;">联络我们 · 商务合作与资料勘误</strong>' +
+          '<button type="button" class="search-close" id="contact-close">关闭</button>' +
+        '</div>' +
+        '<div class="contact-modal-body">' +
+          '<p class="contact-modal-desc">欢迎通过以下官方渠道联系 PyTizi 编辑团队，进行机场收录申请、套餐价格勘误、广告合作或技术交流。</p>' +
+          '<div class="contact-channels">' +
+            '<div class="contact-channel-card">' +
+              '<div class="contact-channel-info">' +
+                '<strong>Gmail 官方邮箱</strong>' +
+                '<span>xintangtang888@gmail.com</span>' +
+              '</div>' +
+              '<div class="contact-channel-btns">' +
+                '<a class="btn btn-primary btn-sm" href="mailto:xintangtang888@gmail.com">发送邮件</a>' +
+                '<button type="button" class="btn btn-outline btn-sm" id="copy-gmail-btn">复制邮箱</button>' +
+              '</div>' +
+            '</div>' +
+            '<div class="contact-channel-card">' +
+              '<div class="contact-channel-info">' +
+                '<strong>Telegram 即时联络</strong>' +
+                '<span>@xintangtang</span>' +
+              '</div>' +
+              '<div class="contact-channel-btns">' +
+                '<a class="btn btn-primary btn-sm" href="https://t.me/xintangtang" target="_blank" rel="noopener noreferrer">打开 Telegram</a>' +
+                '<button type="button" class="btn btn-outline btn-sm" id="copy-tlg-btn">复制账号</button>' +
+              '</div>' +
+            '</div>' +
+          '</div>' +
+          '<p style="margin:14px 0 0;font-size:0.8rem;color:#64748b;">工作时间一般 24 小时内回复 · <a href="' + root + 'contact/index.html">查看完整联系方式页面 →</a></p>' +
+        '</div>' +
+      '</div>';
+    document.body.appendChild(modal);
+
+    var closeBtn = document.getElementById("contact-close");
+    var copyGmail = document.getElementById("copy-gmail-btn");
+    var copyTlg = document.getElementById("copy-tlg-btn");
+
+    contactBtn.addEventListener("click", function () {
+      modal.classList.add("open");
+    });
+    if (closeBtn) {
+      closeBtn.addEventListener("click", function () {
+        modal.classList.remove("open");
+      });
+    }
+    modal.addEventListener("click", function (e) {
+      if (e.target === modal) modal.classList.remove("open");
+    });
+    if (copyGmail && navigator.clipboard) {
+      copyGmail.addEventListener("click", function () {
+        navigator.clipboard.writeText("xintangtang888@gmail.com");
+        copyGmail.textContent = "已复制 ✓";
+        setTimeout(function () { copyGmail.textContent = "复制邮箱"; }, 1800);
+      });
+    }
+    if (copyTlg && navigator.clipboard) {
+      copyTlg.addEventListener("click", function () {
+        navigator.clipboard.writeText("@xintangtang");
+        copyTlg.textContent = "已复制 ✓";
+        setTimeout(function () { copyTlg.textContent = "复制账号"; }, 1800);
+      });
+    }
+  }
 })();
