@@ -16,7 +16,7 @@
   // 2. 站内搜索索引（全部采用相对路径拼接）
   var SEARCH_INDEX = [
   {
-    "title": "首页：2026 中文机场推荐与 VPN 节点选购指南",
+    "title": "首页：2027 中文机场推荐与 VPN 节点选购指南",
     "url": "index.html",
     "type": "首页"
   },
@@ -506,7 +506,7 @@
     "type": "博客"
   },
   {
-    "title": "2026 支持 IPLC / IEPL 专线的机场汇总对比",
+    "title": "2027 支持 IPLC / IEPL 专线的机场汇总对比",
     "url": "blog/iepl-airports-comparison/index.html",
     "type": "博客"
   },

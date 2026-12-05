@@ -63,7 +63,7 @@ const AIRPORTS_DATA = [
     "sources": [
       "jiediantuijian.shop 公开资料提取"
     ],
-    "lastVerified": "2026-12-05",
+    "lastVerified": "2027-12-05",
     "testStatus": "official-data"
   },
   {
@@ -125,7 +125,7 @@ const AIRPORTS_DATA = [
     "sources": [
       "jiediantuijian.shop 公开资料提取"
     ],
-    "lastVerified": "2026-12-05",
+    "lastVerified": "2027-12-05",
     "testStatus": "official-data"
   },
   {
@@ -188,7 +188,7 @@ const AIRPORTS_DATA = [
     "sources": [
       "jiediantuijian.shop 公开资料提取"
     ],
-    "lastVerified": "2026-12-05",
+    "lastVerified": "2027-12-05",
     "testStatus": "official-data"
   },
   {
@@ -250,7 +250,7 @@ const AIRPORTS_DATA = [
     "sources": [
       "jiediantuijian.shop 公开资料提取"
     ],
-    "lastVerified": "2026-12-05",
+    "lastVerified": "2027-12-05",
     "testStatus": "official-data"
   },
   {
@@ -312,7 +312,7 @@ const AIRPORTS_DATA = [
     "sources": [
       "jiediantuijian.shop 公开资料提取"
     ],
-    "lastVerified": "2026-12-05",
+    "lastVerified": "2027-12-05",
     "testStatus": "official-data"
   },
   {
@@ -376,7 +376,7 @@ const AIRPORTS_DATA = [
     "sources": [
       "jiediantuijian.shop 公开资料提取"
     ],
-    "lastVerified": "2026-12-05",
+    "lastVerified": "2027-12-05",
     "testStatus": "official-data"
   },
   {
@@ -437,7 +437,7 @@ const AIRPORTS_DATA = [
     "sources": [
       "jiediantuijian.shop 公开资料提取"
     ],
-    "lastVerified": "2026-12-05",
+    "lastVerified": "2027-12-05",
     "testStatus": "official-data"
   },
   {
@@ -499,7 +499,7 @@ const AIRPORTS_DATA = [
     "sources": [
       "jiediantuijian.shop 公开资料提取"
     ],
-    "lastVerified": "2026-12-05",
+    "lastVerified": "2027-12-05",
     "testStatus": "official-data"
   },
   {
@@ -563,7 +563,7 @@ const AIRPORTS_DATA = [
     "sources": [
       "jiediantuijian.shop 公开资料提取"
     ],
-    "lastVerified": "2026-12-05",
+    "lastVerified": "2027-12-05",
     "testStatus": "official-data"
   },
   {
@@ -624,7 +624,7 @@ const AIRPORTS_DATA = [
     "sources": [
       "jiediantuijian.shop 公开资料提取"
     ],
-    "lastVerified": "2026-12-05",
+    "lastVerified": "2027-12-05",
     "testStatus": "official-data"
   },
   {
@@ -687,7 +687,7 @@ const AIRPORTS_DATA = [
     "sources": [
       "jiediantuijian.shop 公开资料提取"
     ],
-    "lastVerified": "2026-12-05",
+    "lastVerified": "2027-12-05",
     "testStatus": "official-data"
   },
   {
@@ -750,7 +750,7 @@ const AIRPORTS_DATA = [
     "sources": [
       "jiediantuijian.shop 公开资料提取"
     ],
-    "lastVerified": "2026-12-05",
+    "lastVerified": "2027-12-05",
     "testStatus": "official-data"
   },
   {
@@ -810,7 +810,7 @@ const AIRPORTS_DATA = [
     "sources": [
       "jiediantuijian.shop 公开资料提取"
     ],
-    "lastVerified": "2026-12-05",
+    "lastVerified": "2027-12-05",
     "testStatus": "official-data"
   },
   {
@@ -872,7 +872,7 @@ const AIRPORTS_DATA = [
     "sources": [
       "jiediantuijian.shop 公开资料提取"
     ],
-    "lastVerified": "2026-12-05",
+    "lastVerified": "2027-12-05",
     "testStatus": "official-data"
   }
 ];
