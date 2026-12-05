@@ -65,9 +65,11 @@ for (const file of files) {
     }
   }
 
-  // Localhost / test domain check
-  if (/localhost|127\.0\.0\.1|example\.com/i.test(html.replace(/export https_proxy=http:\/\/127\.0\.0\.1:7897/g, ''))) {
-    errors.push(`[Forbidden localhost/test domain] ${rel}`);
+  // Localhost / test domain check in head metadata and href/src attributes (allow 127.0.0.1 in tutorial <code> examples)
+  const headPart = (html.match(/<head[\s\S]*?<\/head>/i) || [''])[0];
+  const attrUrls = [...html.matchAll(/\b(?:href|src|content)=["']([^"']+)["']/gi)].map(m => m[1]).join(' ');
+  if (/localhost|127\.0\.0\.1|example\.com/i.test(headPart + ' ' + attrUrls)) {
+    errors.push(`[Forbidden localhost/test domain in meta/links] ${rel}`);
   }
 
   // JSON-LD validity
