@@ -35,8 +35,8 @@ for (const file of files) {
 
 // Validate airports database
 const airports = require(path.join(ROOT, 'js', 'airports-data.js'));
-if (!Array.isArray(airports) || airports.length < 5) {
-  errors.push('[Airports DB] Expected at least 5 airport entries');
+if (!Array.isArray(airports) || airports.length < 14) {
+  errors.push('[Airports DB] Expected at least 14 airport entries');
 } else {
   for (const a of airports) {
     if (!a.id || !a.name || !a.slug || !Array.isArray(a.plans) || a.plans.length === 0) {

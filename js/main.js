@@ -16,8 +16,8 @@
   // 2. 站内搜索索引（全部采用相对路径拼接）
   var SEARCH_INDEX = [
     { title: "首页：2026 中文机场推荐与 VPN 节点选购指南", url: "index.html", type: "首页" },
-    { title: "性价比机场排行榜（每 GB 成本自动折算）", url: "ranking/value/index.html", type: "排行榜" },
-    { title: "机场综合排行榜（公开维度评分）", url: "ranking/overall/index.html", type: "排行榜" },
+    { title: "性价比机场排行榜（14 家每 GB 成本折算）", url: "ranking/value/index.html", type: "排行榜" },
+    { title: "机场综合排行榜（14 家公开维度排序）", url: "ranking/overall/index.html", type: "排行榜" },
     { title: "低预算机场排行榜", url: "ranking/budget/index.html", type: "排行榜" },
     { title: "稳定性机场排行榜", url: "ranking/stable/index.html", type: "排行榜" },
     { title: "机场横向对比工具（2-4家对比）", url: "compare/index.html", type: "对比工具" },
@@ -27,11 +27,6 @@
     { title: "稳定优先机场推荐专题", url: "recommend/stable/index.html", type: "推荐专题" },
     { title: "AI 服务专用机场推荐（ChatGPT / Claude）", url: "recommend/ai/index.html", type: "推荐专题" },
     { title: "流媒体解锁机场推荐（Netflix / YouTube）", url: "recommend/streaming/index.html", type: "推荐专题" },
-    { title: "Just My Socks 品牌资料与独立评测", url: "review/justmysocks/index.html", type: "评测" },
-    { title: "魔戒机场 (Mojie) 品牌资料与独立评测", url: "review/mojie/index.html", type: "评测" },
-    { title: "FlowerCloud (花云) 品牌资料与独立评测", url: "review/flowercloud/index.html", type: "评测" },
-    { title: "TAG 机场品牌资料与独立评测", url: "review/tagcloud/index.html", type: "评测" },
-    { title: "AmyTelecom 品牌资料与独立评测", url: "review/amytelecom/index.html", type: "评测" },
     { title: "Windows 客户端使用教程（Clash Verge Rev / v2rayN）", url: "guides/windows/index.html", type: "教程" },
     { title: "Android 安卓客户端使用教程", url: "guides/android/index.html", type: "教程" },
     { title: "iOS 苹果手机小火箭 / Stash 教程", url: "guides/ios/index.html", type: "教程" },
@@ -49,6 +44,16 @@
     { title: "什么是机场订阅链接？安全使用注意事项", url: "glossary/subscription/index.html", type: "百科" }
   ];
 
+  if (window.PYTIZI_AIRPORTS) {
+    window.PYTIZI_AIRPORTS.forEach(function (a) {
+      SEARCH_INDEX.push({
+        title: a.name + " 评测与套餐价格（" + a.billingNote + "）",
+        url: "review/" + a.slug + "/index.html",
+        type: "品牌评测"
+      });
+    });
+  }
+
   var searchBtn = document.getElementById("search-open");
   var searchModal = document.getElementById("search-modal");
   var searchClose = document.getElementById("search-close");
@@ -60,10 +65,10 @@
     var q = (query || "").trim().toLowerCase();
     var matches = SEARCH_INDEX.filter(function (item) {
       return !q || item.title.toLowerCase().indexOf(q) !== -1 || item.type.toLowerCase().indexOf(q) !== -1;
-    }).slice(0, 12);
+    }).slice(0, 14);
 
     if (matches.length === 0) {
-      searchResults.innerHTML = '<div style="padding:16px;color:#64748b;font-size:0.9rem;">未找到相关内容，请尝试输入“机场”“节点”“教程”或品牌名称。</div>';
+      searchResults.innerHTML = '<div style="padding:16px;color:#64748b;font-size:0.9rem;">未找到相关内容，请尝试输入“微风”“飞猫”“隐形人”“性价比”或“Windows”。</div>';
       return;
     }
 
@@ -107,7 +112,7 @@
 
   if (compareControls && compareBody && window.PYTIZI_AIRPORTS) {
     var airports = window.PYTIZI_AIRPORTS;
-    var selectedIds = ["justmysocks", "mojie", "flowercloud"];
+    var selectedIds = ["breezenet", "feimaoyun", "yinxingren"];
 
     function renderCompare() {
       compareControls.innerHTML = airports.map(function (a) {
@@ -145,7 +150,7 @@
         { label: "流媒体支持", fn: function (a) { return (a.streamingSupport || ["尚未核实"]).join("、"); } },
         { label: "主要优点", fn: function (a) { return a.advantages.join("；"); } },
         { label: "注意事项 / 缺点", fn: function (a) { return a.disadvantages.join("；"); } },
-        { label: "数据核验状态", fn: function (a) { return (a.testStatus === "official-data" ? "公开资料整理" : "尚未核实") + "（" + (a.lastVerified || "尚未核实") + "）"; } }
+        { label: "官网直达", fn: function (a) { return a.affiliateUrl ? '<a href="' + a.affiliateUrl + '" target="_blank" rel="nofollow sponsored noopener noreferrer">直达官网 →</a>' : "尚未核实"; } }
       ];
 
       compareBody.innerHTML = rows.map(function (row) {
