@@ -901,4 +901,24 @@
 
     renderCompare();
   }
+
+  // 4. 首页品牌目录筛选标签
+  var filterTabs = document.getElementById("brand-filter-tabs");
+  var brandGrid = document.getElementById("brand-directory-grid");
+  if (filterTabs && brandGrid) {
+    filterTabs.addEventListener("click", function (e) {
+      var btn = e.target.closest("[data-filter]");
+      if (!btn) return;
+      var filter = btn.getAttribute("data-filter");
+      var tabs = filterTabs.querySelectorAll("[data-filter]");
+      for (var i = 0; i < tabs.length; i++) tabs[i].classList.remove("active");
+      btn.classList.add("active");
+
+      var tiles = brandGrid.querySelectorAll(".brand-tile");
+      for (var j = 0; j < tiles.length; j++) {
+        var tags = (tiles[j].getAttribute("data-tags") || "").split(",");
+        tiles[j].style.display = (filter === "all" || tags.indexOf(filter) !== -1) ? "flex" : "none";
+      }
+    });
+  }
 })();
