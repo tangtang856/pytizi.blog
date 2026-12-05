@@ -1,0 +1,4 @@
+node_modules/
+dist/
+.indexnow-key
+.DS_Store

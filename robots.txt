@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pytizi.blog/sitemap-index.xml

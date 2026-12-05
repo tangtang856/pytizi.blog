@@ -1,0 +1,30 @@
+Keyword,Intent,Target URL,Page Type,Priority,Title,H1
+机场推荐,Commercial Investigation,https://pytizi.blog/,Homepage,P0,2026 中文机场推荐与 VPN 节点选购指南 | 避坑与性价比排行 - PyTizi,中文机场推荐与 VPN 节点选购指南
+梯子推荐,Commercial Investigation,https://pytizi.blog/,Homepage,P0,2026 中文机场推荐与 VPN 节点选购指南 | 避坑与性价比排行 - PyTizi,中文机场推荐与 VPN 节点选购指南
+vpn推荐,Commercial Investigation,https://pytizi.blog/,Homepage,P0,2026 中文机场推荐与 VPN 节点选购指南 | 避坑与性价比排行 - PyTizi,中文机场推荐与 VPN 节点选购指南
+性价比机场,Commercial Investigation,https://pytizi.blog/ranking/value/,Ranking Page,P0,性价比机场排行榜：每 GB 流量成本与折算规则对比 - PyTizi,性价比机场排行榜
+机场节点,Informational / Commercial,https://pytizi.blog/blog/airport-nodes-guide/,Blog Article,P0,机场节点是什么意思？IPLC、IEPL 与中转节点区别解析 - PyTizi,机场节点是什么意思？线路类型与节点选择指南
+vpn机场,Informational / Commercial,https://pytizi.blog/blog/vpn-vs-airport/,Blog Article,P0,VPN 与机场有什么区别？协议、速度与适用场景对比 - PyTizi,VPN 与机场的区别：原理、协议与选择建议
+vpn节点,Informational,https://pytizi.blog/glossary/node/,Glossary,P1,什么是 VPN 节点与机场节点？地区、倍率与延迟说明 - PyTizi,VPN 节点与机场节点基础百科
+vpn,Informational,https://pytizi.blog/glossary/vpn/,Glossary,P1,什么是 VPN？工作原理、常见协议与安全性基础 - PyTizi,什么是 VPN？基础概念与工作原理解析
+低预算机场推荐,Commercial Investigation,https://pytizi.blog/recommend/budget/,Recommend Pillar,P1,低预算机场推荐：按量计费与入门套餐选购指南 - PyTizi,低预算机场与入门套餐推荐
+高端专线机场推荐,Commercial Investigation,https://pytizi.blog/recommend/premium/,Recommend Pillar,P1,高端专线机场推荐：IPLC/IEPL 稳定商务与低延迟方案 - PyTizi,高端专线机场推荐
+新手机场推荐,Commercial Investigation,https://pytizi.blog/recommend/beginner/,Recommend Pillar,P1,新手机场推荐：一键客户端与简单上手方案 - PyTizi,新手入门机场推荐指南
+稳定机场推荐,Commercial Investigation,https://pytizi.blog/recommend/stable/,Recommend Pillar,P1,高稳定性机场推荐：多线冗余与晚高峰可用性考察维度 - PyTizi,稳定优先机场推荐指南
+AI 服务机场推荐,Commercial Investigation,https://pytizi.blog/recommend/ai/,Recommend Pillar,P1,AI 服务专用机场推荐：ChatGPT、Claude 与 Gemini 节点支持说明 - PyTizi,AI 服务与开发工具适用机场推荐
+流媒体机场推荐,Commercial Investigation,https://pytizi.blog/recommend/streaming/,Recommend Pillar,P1,流媒体解锁机场推荐：Netflix、YouTube 4K 与 Disney+ 节点考察 - PyTizi,流媒体解锁机场推荐指南
+机场综合排行榜,Commercial Investigation,https://pytizi.blog/ranking/overall/,Ranking Page,P1,机场综合排行榜：公开维度评分规则与品牌对比 - PyTizi,机场综合排行榜
+低预算机场排行榜,Commercial Investigation,https://pytizi.blog/ranking/budget/,Ranking Page,P1,低预算机场排行榜：月付入门与不限时按量方案对比 - PyTizi,低预算机场排行榜
+稳定性机场排行榜,Commercial Investigation,https://pytizi.blog/ranking/stable/,Ranking Page,P1,稳定性机场排行榜：SLA、多线备份与运营时长维度对比 - PyTizi,稳定性机场排行榜
+机场横向对比,Commercial Investigation,https://pytizi.blog/compare/,Compare Tool,P1,机场横向对比工具：价格、协议、节点与流媒体支持对比 - PyTizi,机场横向对比工具
+Windows 梯子使用教程,Tutorial,https://pytizi.blog/guides/windows/,Guide,P1,Windows 机场客户端使用教程：Clash Verge Rev 与 v2rayN 配置指南 - PyTizi,Windows 客户端安装与订阅导入教程
+Android 梯子使用教程,Tutorial,https://pytizi.blog/guides/android/,Guide,P1,Android 安卓机场客户端教程：Clash Meta 与 v2rayNG 设置指南 - PyTizi,Android 客户端配置使用教程
+iOS 梯子使用教程,Tutorial,https://pytizi.blog/guides/ios/,Guide,P1,iOS 苹果手机梯子教程：Shadowrocket 小火箭与 Stash 配置说明 - PyTizi,iOS 客户端配置与使用教程
+macOS 梯子使用教程,Tutorial,https://pytizi.blog/guides/macos/,Guide,P1,macOS 苹果电脑机场教程：Clash Verge Rev 与 Surge 基础设置 - PyTizi,macOS 客户端配置使用教程
+机场怎么选不踩坑,Informational,https://pytizi.blog/blog/how-to-choose-airport/,Blog Article,P1,新手如何挑选靠谱机场？避开跑路与虚假宣传的 6 个检查项 - PyTizi,新手如何挑选靠谱机场：避坑与核验清单
+机场倍率是什么意思,Informational,https://pytizi.blog/glossary/multiplier/,Glossary,P2,机场节点倍率是什么意思？如何正确计算实际可用流量 - PyTizi,机场节点倍率与流量折算说明
+什么是 IPLC 专线,Informational,https://pytizi.blog/glossary/iplc/,Glossary,P2,什么是 IPLC 与 IEPL 专线？与普通中转节点的差异 - PyTizi,IPLC 与 IEPL 专线技术百科
+什么是 Trojan 协议,Informational,https://pytizi.blog/glossary/trojan/,Glossary,P2,什么是 Trojan、VLESS 与 Shadowsocks 协议？原理与对比 - PyTizi,常见代理协议科普：SS、Trojan 与 VLESS
+什么是订阅链接,Informational,https://pytizi.blog/glossary/subscription/,Glossary,P2,什么是机场订阅链接？安全使用与更新注意事项 - PyTizi,机场订阅链接基础与安全说明
+机场测速怎么看,Informational,https://pytizi.blog/blog/how-to-read-speedtest/,Blog Article,P2,如何正确看待机场测速图？延迟、丢包与晚高峰真实体验 - PyTizi,如何正确解读机场测速与延迟数据
+不限时按量机场划算吗,Informational,https://pytizi.blog/blog/pay-as-you-go-airports/,Blog Article,P2,不限时按量计费机场适合谁？与月付套餐的成本对比 - PyTizi,按量计费与包月套餐对比分析
