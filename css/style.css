@@ -336,7 +336,7 @@ code {
 .hero-portal h1 {
   margin: 0 0 14px;
   color: #ffffff;
-  font-size: clamp(1.75rem, 3.2vw, 2.4rem);
+  font-size: clamp(1.45rem, 2.45vw, 2.05rem);
   font-weight: 800;
 }
 .hero-lead {
