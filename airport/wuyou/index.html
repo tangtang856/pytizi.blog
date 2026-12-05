@@ -60,14 +60,14 @@
           <span>最后核验：2026-12-05</span>
           <span>资料属性：公开资料整理（非主观跑分）</span>
         </div>
-        <div class="callout"><strong>核心结论：</strong>主打真实 IPLC 专线链路的均衡型机场，¥19/月起提供 100GB 月度流量，支持 Shadowsocks 与 V2Ray 协议。 起步门槛 <strong>¥19/月起（100GB/月，约 ¥0.190/GB）</strong>，采用IPLC 国际专线。</div>
+        <div class="callout"><strong>核心结论：</strong>主打真实 IPLC 专线链路的均衡型机场，¥19/月起提供 100GB 月度流量，支持 Shadowsocks 与 V2Ray 协议。 在本站 14 家综合顺位中位列 <strong>#4</strong>，起步门槛 <strong>¥19/月起（100GB/月，约 ¥0.190/GB）</strong>，采用IPLC 国际专线。</div>
         
-      <div class="callout"><strong>公开优惠码参考：</strong>结账时可尝试输入 <code>wuyou666</code>（具体折扣与有效期以官方实时结账页面为准）。</div>
-      <h2>基础参数与技术规格</h2>
+      <div class="callout"><strong>公开优惠码参考：</strong>结账时可尝试输入 <code>wuyou666</code>（具体折扣幅度与适用套餐请以官方实时结账页面为准）。</div>
+      <h2>一、基础参数与技术规格总览</h2>
       <div class="table-wrap">
         <table>
           <tbody>
-            <tr><th>品牌全称</th><td>无忧</td></tr>
+            <tr><th>品牌全称</th><td>无忧（综合顺位 #4）</td></tr>
             <tr><th>官网直达</th><td><a href="https://wep01.worryfreeaff.com/#/?code=oGi9FQ0J" target="_blank" rel="nofollow sponsored noopener noreferrer">前往 无忧 官网（含推广链接）</a></td></tr>
             <tr><th>计费起步</th><td>¥19 / 月起（100GB/月，折算约 ¥0.190/GB）</td></tr>
             <tr><th>线路架构</th><td>IPLC 国际专线</td></tr>
@@ -81,7 +81,13 @@
         </table>
       </div>
 
-      <h2>套餐价格与单价折算表</h2>
+      <h2>二、网络架构与技术特征</h2>
+      
+      <p>无忧 在公开产品定位中明确采用<strong>IPLC 国际专线</strong>。与直接走公网国际出口的普通 VPS 直连不同，专线架构通常由国内多线 BGP 入口机房先行接入电信、联通与移动用户流量，再通过运营商内网点对点跨境专线传输至海外落地 POP 节点。</p>
+      <p>这种传输拓扑的核心价值在于：当晚间 20:00–23:00 家庭宽带国际出口出现拥堵与随机丢包时，专线内网通道能有效隔离公网抖动，降低 TCP 重传率，从而保障远程会议、代码同步与 4K 流媒体的连续播放体验。</p>
+    
+
+      <h2>三、套餐价格与单价折算表</h2>
       <div class="table-wrap">
         <table>
           <thead><tr><th>套餐档位</th><th>参考价格</th><th>月流量</th><th>折算单价</th><th>计费周期</th><th>设备限制</th></tr></thead>
@@ -99,8 +105,22 @@
       </div>
 
       
+    <h2>不同使用场景下的流量与预算评估</h2>
+    <p>以 无忧 入门月付 <strong>¥19/月含 100GB</strong>（折算约 ¥0.190/GB）为基准，不同用户的适配度如下：</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>使用强度</th><th>典型用途</th><th>预估月耗流量</th><th>无忧 入门档适配度</th></tr></thead>
+        <tbody>
+          <tr><td><strong>轻度用户</strong></td><td>查文献、GitHub、ChatGPT/Claude 文字问答</td><td>15–40 GB / 月</td><td>非常充裕，入门档即可轻松覆盖</td></tr>
+          <tr><td><strong>中度主力</strong></td><td>远程办公、日常浏览 + 每日 1 小时 1080P 视频</td><td>80–120 GB / 月</td><td>建议留意月底流量余量或升级更高档位</td></tr>
+          <tr><td><strong>重度影音</strong></td><td>每日 2 小时以上 YouTube 4K / 大型开发镜像下载</td><td>200–400+ GB / 月</td><td>入门档可能偏紧，建议在官网选择更大流量套餐</td></tr>
+        </tbody>
+      </table>
+    </div>
+  
+      
     <h2>节点分布与晚高峰测速基准参考</h2>
-    <p>下表整理自公开参考基准（来源：<code>jiediantuijian.shop</code> 2026-11-26 晚高峰 20:30–22:30 抽测采样），涵盖延迟（Ping）、抖动（Jitter）、丢包率、峰值下载吞吐与 YouTube 4K 速率；<strong>本站尚未对其开展独立长周期复测</strong>，实际体验受本地宽带运营商影响。</p>
+    <p>下表整理自公开参考基准（来源：<code>jiediantuijian.shop</code> 2026-11-26 晚高峰 20:30–22:30 千兆宽带抽测采样），涵盖延迟（Ping）、网络抖动（Jitter）、晚高峰丢包率、峰值下载吞吐与 YouTube 4K 速率。<strong>透明提示：</strong>本站尚未对其开展独立长周期复测，家庭宽带实际速率会因所在省市运营商出口及路由器性能而有所差异。</p>
     <div class="table-wrap">
       <table>
         <thead>
@@ -177,9 +197,30 @@
   </tbody>
       </table>
     </div>
+    <h3>各区域节点实操选路建议</h3>
+    <ul>
+      <li><strong>中国香港（HK）</strong>：物理距离最近、延迟通常最低，适合日常网页检索、GitHub 代码拉取、港股行情及 Bilibili 港澳台限定番剧；<strong>不建议用于 ChatGPT / Claude</strong>。</li>
+      <li><strong>日本（JP）与新加坡（SG）</strong>：延迟适中且官方支持主流 AI 工具，是访问 ChatGPT、Claude、Gemini 及东南亚跨境业务的主力节点。</li>
+      <li><strong>中国台湾（TW）</strong>：繁中流媒体（巴哈姆特动画疯、台区 Netflix）体验极佳，且对部分 AI 工具兼容性良好。</li>
+      <li><strong>美国（US）与欧洲（EU）</strong>：适合美区 Apple ID、PayPal、美区限定流媒体（Max/Hulu）及全量 AI 工具免风控场景。</li>
+    </ul>
   
 
-      <h2>相关操作与延伸阅读</h2>
+      <h2>四、全平台客户端搭配建议</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>系统平台</th><th>推荐客户端</th><th>建议路由模式</th><th>协议与设置备注</th></tr></thead>
+          <tbody>
+    <tr><td><strong>Windows</strong></td><td>Clash Verge Rev / v2rayN</td><td>规则分流（Rule）+ 按需开启 TUN 模式</td><td>支持 Shadowsocks / V2Ray 通用协议，低性能路由器亦可轻松运行</td></tr>
+    <tr><td><strong>macOS</strong></td><td>Clash Verge Rev / Surge</td><td>Rule 模式 + 终端代理或增强模式</td><td>Apple Silicon 建议选 arm64 原生版本</td></tr>
+    <tr><td><strong>iOS / iPadOS</strong></td><td>Shadowrocket（小火箭）/ Stash</td><td>全局路由设为“配置（Config）”</td><td>仅在 App Store 切换外区账号下载正版</td></tr>
+    <tr><td><strong>Android</strong></td><td>Clash Meta / v2rayNG</td><td>启用分应用代理 + 电池无限制保活</td><td>避免国内网银与视频 App 走代理浪费流量</td></tr>
+    <tr><td><strong>路由器</strong></td><td>OpenWrt (OpenClash / PassWall)</td><td>绕过中国大陆 IP（ChinaList）</td><td>SS/Trojan 对硬路由 CPU 占用较低</td></tr>
+  </tbody>
+        </table>
+      </div>
+
+      <h2>五、延伸阅读与直达入口</h2>
       <p>
         <a class="btn btn-primary" href="../../review/wuyou/index.html">阅读 无忧 深度评测 →</a>
         <a class="btn btn-outline" href="https://wep01.worryfreeaff.com/#/?code=oGi9FQ0J" target="_blank" rel="nofollow sponsored noopener noreferrer">直达 无忧 官网</a>
